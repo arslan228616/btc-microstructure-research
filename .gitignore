@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+data/
+recorder/*.log
+recorder/*.pid
+recorder/STOP
+.env
